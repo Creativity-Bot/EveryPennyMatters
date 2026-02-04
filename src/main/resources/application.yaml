@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: epw.api
+  datasource:
+    url: jdbc:mysql://localhost:3306/ukcompareprices?useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
